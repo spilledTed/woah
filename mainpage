@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Your Name – Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Hi, I'm Alex</h1>
+    <p>Developer &ensp;・&ensp; Coffee addict &ensp;・&ensp; Sometimes I write</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>What I'm working on</h2>
+      <ul>
+        <li>Building a tiny game in Rust</li>
+        <li>Learning how shaders actually work</li>
+        <li>Redesigning this very page</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Find me</h2>
+      <p>
+        <a href="https://github.com/yourusername">GitHub</a> •
+        <a href="https://x.com/yourhandle">X/Twitter</a> •
+        <a href="mailto:you@example.com">Email</a>
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Your Name – Hosted on <a href="https://pages.github.com">GitHub Pages</a></p>
+  </footer>
+
+</body>
+</html>
